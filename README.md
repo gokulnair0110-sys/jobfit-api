@@ -73,7 +73,7 @@ Copy `.env.example` to `.env` (or export variables in your shell):
 ## Running Tests
 
 ```bash
-pytest -v
+python -m pytest -v
 ```
 
 ## Docker
